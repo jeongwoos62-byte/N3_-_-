@@ -1,0 +1,16 @@
+{
+  "name": "JLPT N3 모바일 단어장",
+  "short_name": "N3 단어장",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fbfcfd",
+  "theme_color": "#285e57",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" role="img" aria-label="N3 단어장">
+  <rect width="192" height="192" rx="32" fill="#285e57" />
+  <path d="M33 42h126v108H33z" fill="#ffffff" opacity=".96" />
+  <path d="M47 58h98v8H47zm0 18h64v8H47zm0 64h98v8H47z" fill="#dfe7e3" />
+  <text x="96" y="116" text-anchor="middle" font-size="58" font-family="Arial, sans-serif" font-weight="700" fill="#18211f">N3</text>
+  <circle cx="148" cy="145" r="25" fill="#f5c542" />
+  <text x="148" y="157" text-anchor="middle" font-size="31" font-family="Arial, sans-serif" font-weight="700" fill="#18211f">語</text>
+</svg>
