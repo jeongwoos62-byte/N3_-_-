@@ -16,6 +16,7 @@ const els = {
   dueCount: document.querySelector("#dueCount"),
   prevDay: document.querySelector("#prevDay"),
   nextDay: document.querySelector("#nextDay"),
+  programLabel: document.querySelector("#programLabel"),
   percentLabel: document.querySelector("#percentLabel"),
   programMeter: document.querySelector("#programMeter"),
   tabButtons: [...document.querySelectorAll(".tab-button")],
@@ -306,6 +307,7 @@ function renderSummary() {
   els.leftCount.textContent = String(left);
   els.knownCount.textContent = String(learned);
   els.dueCount.textContent = String(due);
+  els.programLabel.textContent = `총 ${WORDS.length}단어 · 90일`;
   els.percentLabel.textContent = `${percent}%`;
   els.programMeter.style.width = `${percent}%`;
   els.prevDay.disabled = day <= 1;
